@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="outerRing" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffe566"/>
+      <stop offset="50%" stop-color="#f5c518"/>
+      <stop offset="100%" stop-color="#8b5e00"/>
+    </radialGradient>
+    <radialGradient id="innerBg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3a1a00"/>
+      <stop offset="100%" stop-color="#0f0500"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff0a0"/>
+      <stop offset="35%" stop-color="#f5c518"/>
+      <stop offset="100%" stop-color="#a06000"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dot ring outer -->
+  <circle cx="32" cy="4.5" r="1.6" fill="#f5c518"/>
+  <circle cx="42" cy="6.5" r="1.4" fill="#e05c00"/>
+  <circle cx="51" cy="13"  r="1.6" fill="#f5c518"/>
+  <circle cx="57" cy="22"  r="1.4" fill="#e05c00"/>
+  <circle cx="59.5" cy="32" r="1.6" fill="#f5c518"/>
+  <circle cx="57" cy="42"  r="1.4" fill="#e05c00"/>
+  <circle cx="51" cy="51"  r="1.6" fill="#f5c518"/>
+  <circle cx="42" cy="57.5" r="1.4" fill="#e05c00"/>
+  <circle cx="32" cy="59.5" r="1.6" fill="#f5c518"/>
+  <circle cx="22" cy="57.5" r="1.4" fill="#e05c00"/>
+  <circle cx="13" cy="51"  r="1.6" fill="#f5c518"/>
+  <circle cx="7"  cy="42"  r="1.4" fill="#e05c00"/>
+  <circle cx="4.5" cy="32" r="1.6" fill="#f5c518"/>
+  <circle cx="7"  cy="22"  r="1.4" fill="#e05c00"/>
+  <circle cx="13" cy="13"  r="1.6" fill="#f5c518"/>
+  <circle cx="22" cy="6.5" r="1.4" fill="#e05c00"/>
+
+  <!-- Gold outer ring -->
+  <circle cx="32" cy="32" r="27" fill="url(#outerRing)"/>
+  <!-- Inner dark circle -->
+  <circle cx="32" cy="32" r="22" fill="url(#innerBg)"/>
+  <!-- Gold ring lines -->
+  <circle cx="32" cy="32" r="24.5" fill="none" stroke="#ffe566" stroke-width="0.8" opacity="0.7"/>
+  <circle cx="32" cy="32" r="22.5" fill="none" stroke="#a06000" stroke-width="0.5" opacity="0.9"/>
+
+  <!-- BIG -->
+  <text x="32" y="29" text-anchor="middle"
+    font-family="Arial Black,Impact,sans-serif" font-weight="900" font-size="13.5"
+    fill="url(#goldText)" filter="url(#glow)" letter-spacing="0.5">BIG</text>
+
+  <!-- WIN -->
+  <text x="32" y="43" text-anchor="middle"
+    font-family="Arial Black,Impact,sans-serif" font-weight="900" font-size="13.5"
+    fill="url(#goldText)" filter="url(#glow)" letter-spacing="0.5">WIN</text>
+</svg>

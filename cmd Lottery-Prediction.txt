@@ -1,0 +1,5 @@
+cd Lottery-Prediction
+docker-compose up -d
+# API → http://localhost:8000
+# Dashboard → http://localhost:3000  (pnpm dev)
+# Streamlit (legacy) → http://localhost:8501

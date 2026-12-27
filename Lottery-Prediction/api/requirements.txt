@@ -1,0 +1,20 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+python-multipart>=0.0.9
+python-dotenv>=1.0.0
+httpx>=0.24.0
+psycopg2-binary>=2.9.0
+# These versions were tested together. Change them as a group.
+numpy==2.4.6
+pandas==3.0.6
+scikit-learn==1.9.1
+tensorflow==2.22.1
+scipy==1.17.1
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+statsmodels==0.15.0
+duckduckgo-search>=6.0.0
+darts==0.48.1
+lightgbm==4.7.0
+keras==3.16.0

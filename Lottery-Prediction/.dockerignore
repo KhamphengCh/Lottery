@@ -1,0 +1,29 @@
+# Node
+animal-number-prediction/node_modules
+animal-number-prediction/.next
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+
+# Large model files (mounted as volume at runtime)
+models/*.h5
+models/*.pkl
+
+# Datasets are mounted as volume at runtime
+# (keep datasets/ in context so COPY works, but exclude large files)
+datasets/*.xls
+datasets/*.xlsx
+
+# Git
+.git
+.gitignore
+
+# Misc
+*.log
+.env
+
+# Local backups
+backups

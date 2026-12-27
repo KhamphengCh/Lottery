@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+mcp_setup_21st.json
+
+# Personal files
+about-me.md
+god-help-me.md
+Germany_Paris_London_Itinerary.docx
+Europe_Comparison.xlsx
+
+# Trained models (large, made again by training)
+Lottery-Prediction/models/
+
+# Backups and generated data
+Lottery-Prediction/backups/
+Lottery-Prediction/datasets/results_backups/
+Lottery-Prediction/datasets/_db_export.csv
+lottery_backup_*.zip
+lottery-backup-*.zip
+
+# Build output and caches
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.log
+
+# Temporary files
+_tmp_*
+~$*
